@@ -1,11 +1,11 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg_lite.xml.gz; http://gabbarit.drm-play.com/epg_1.xml.gz"
-#EXTINF:-1 tvg-id="digital-desire" group-title="成人", Digital Desire
+#EXTINF:-1 tvg-id="digital-desire" group-title="成人",Digital Desire
 #EXTVLCOPT:http-user-agent=Wink
 http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="brazzers-tv-europe" group-title="成人", Brazzers TV Europe
+#EXTINF:-1 tvg-id="brazzers-tv-europe" group-title="成人",Brazzers TV Europe
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="dorcel" group-title="成人", Dorcel TV HD
+#EXTINF:-1 tvg-id="dorcel" group-title="成人",Dorcel TV HD
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="eroxxxhd" group-title="成人",Eroxxx HD
